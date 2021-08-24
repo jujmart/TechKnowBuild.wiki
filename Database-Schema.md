@@ -1,1 +1,1 @@
-![Database Schema](https://github.com/jujmart/TechKnowBuild/main/blob/Wiki-Support/Database-Schema.png?raw=true)
+![Database Schema](https://github.com/jujmart/TechKnowBuild/blob/main/Wiki-Support/Database-Schema.png?raw=true)
